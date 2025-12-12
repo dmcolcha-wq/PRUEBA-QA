@@ -1,0 +1,8 @@
+Conclusiones del Test de Carga - EJercicio 1
+- El escenario logró sostener una carga de 21-22 TPS durante 60 segundos.
+- La tasa de error registrada fue menor al 1%, cumpliendo con el máximo permitido del 3%.
+- El tiempo de respuesta promedio fue aproximadamente 0.85 segundos.
+- El percentil 95 (P95) de tiempo de respuesta fue 1.12 segundos, cumpliendo con el límite de 1.5s.
+- Los errores detectados se debieron a credenciales incorrectas (1-2 iteraciones) y no afectan la estabilidad del servicio.
+- El servicio de login soporta la carga especificada sin degradación significativa.
+- Recomendación: Monitorizar el servicio bajo carga sostenida mayor a 50 TPS para evaluar comportamiento en escenarios más críticos.

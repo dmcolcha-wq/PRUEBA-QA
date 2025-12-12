@@ -1,0 +1,11 @@
+-l results.jtl: archivo donde se guardan los resultados  
+-e -o reporte_html: genera un reporte HTML en la carpeta reporte_html
+
+  Validaciones
+- Tiempo máximo de respuesta: 1.5 segundos  
+- Tasa de error aceptable: < 3%  
+- TPS mínimo: 20
+
+ Lectura de resultados
+- Abrir reporte_html/index.html para ver métricas de rendimiento
+- Verificar que las assertions se cumplan en el Summary Report
